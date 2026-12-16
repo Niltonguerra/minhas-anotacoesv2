@@ -32,5 +32,7 @@ explicação de arquitetura de camadas:
 quando foi criado:
 - criado em 2003 no livro domain driver design do autor erick evans
 
+## dicas:
+- a entidade deve ser auto suficiente, as validação de campos e libs que fazem a mesma devem ser auto contidas dentro da classe entidade.
 
 
