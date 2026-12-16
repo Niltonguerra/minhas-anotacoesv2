@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notas_bibliograficas/cursos_curtos/autodidata/csharp/duvidas faceis de responder.md",
+                "file": "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/aula1.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "duvidas faceis de responder"
+              "title": "aula1"
             }
           }
         ]
@@ -84,7 +84,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 258.5
+    "width": 258.5,
+    "collapsed": true
   },
   "right": {
     "id": "97b02b840f8d46bb",
@@ -232,7 +233,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 323.5
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -253,17 +255,23 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "2e517273b7d43487",
+  "active": "f4c768063e9835e2",
   "lastOpenFiles": [
+    "notas_bibliograficas/cursos_curtos/udemy/indice-udemy.md",
+    "notas_bibliograficas/cursos_curtos/autodidata/autodidata.md",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/aula1.md",
+    "notas_bibliograficas/cursos_curtos/autodidata/csharp/duvidas faceis de responder.md",
+    "notas_bibliograficas/cursos_curtos/autodidata/csharp/Coleções e LINQ.md",
+    "notas_bibliograficas/cursos_curtos/autodidata/csharp/async-wait-Task.md",
+    "Sem título 1.md",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet",
+    "notas_bibliograficas/cursos_curtos/udemy",
+    "Sem título.md",
+    "notas_permanentes/utilitarios/estudo_sobre_obsidian/códigos de destaque para personalizar.md",
     "notas_bibliograficas/cursos_curtos/autodidata/csharp/perguntas de entrevista.md",
     "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/CRECI-2026-links de apoio.md",
     "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/edital.pdf",
     "notas_bibliograficas/cursos_curtos/concursosPublicos/concurco-publico.md",
-    "notas_bibliograficas/cursos_curtos/autodidata/csharp/async-wait-Task.md",
-    "notas_bibliograficas/cursos_curtos/autodidata/csharp/Coleções e LINQ.md",
-    "Sem título 1.md",
-    "Sem título.md",
-    "notas_bibliograficas/cursos_curtos/autodidata/csharp/duvidas faceis de responder.md",
     "notas_bibliograficas/cursos_curtos/autodidata/csharp/indice.md",
     "notas_bibliograficas/cursos_longos/FIAP/modulo5/microservicos/8-microservicos-patterns.md",
     "notas_bibliograficas/cursos_curtos/autodidata/csharp",
@@ -281,8 +289,6 @@
     "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula05/DDD -Aula5-posgraduacao.pdf",
     "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula04/DDD -Aula4-posgraduacao.pdf",
     "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula03/DDD -Aula3-posgraduacao.pdf",
-    "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula02-domain storytelling/DDD -Aula2-posgraduacao.pdf",
-    "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula-01-introducao-ddd/DDD -Aula1-posgraduacao.pdf",
     "DDD - Aula 6 - PÓS-GRADUAÇÃO ON.pdf.md",
     "Ddrdgdgf.md",
     "Teste.md",
@@ -290,10 +296,6 @@
     "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/material de estudo/tentativas de fazer a prova/tentativa01/explicando os erros que cometi.md",
     "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/material de estudo/estudos da materia/conteudo-expecifico/aula8-ref e out em csharp.md",
     "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/material de estudo/estudos da materia/conteudo-expecifico/aula6-protocolo tcp-ip.md",
-    "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/material de estudo/estudos da materia/conteudo-expecifico/aula7-redinicoes de rede-dhcp.md",
-    "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/material de estudo/estudos da materia/conteudo-expecifico/aula5-modelo osi.md",
-    "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/material de estudo/estudos da materia/conteudo-expecifico/aula4-pilha e fila.md",
-    "notas_bibliograficas/cursos_longos/FIAP/modulo5/redes/aula1-termos de rede e modelo OSI.md",
     "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/img/Pasted image 20260907175849.png",
     "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/img/Pasted image 20260907204723.png",
     "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/img/Pasted image 20260907175911.png",
