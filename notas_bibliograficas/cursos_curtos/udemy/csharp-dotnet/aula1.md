@@ -20,4 +20,31 @@ table of contents: Create table of contents
 
 
 
+comando para criar solução:
+``` bash
+dotnet new solution
+```
 
+
+vou anotar porque quero anotar... kkkk
+
+explicação de arquitetura de camadas:
+quando foi criado:
+- criado em 2003 no livro domain driver design do autor erick evans
+
+camada domínio:
+coisa que tem a ver com as entidades de dominio
+
+
+o professor passou  serviço como se fosse uma camada ao lado de aplicação e domínio e infraestrutura, jovem, meio que isso está errado, o serviço normalmente, pedendendo do tipo de ação que faz, pode ficar no domínio se e somente se tiver mais a ver com o domínio e ficar no application se for uma coisa mais apartada da entidade, enfim, é só um pensamento que me veio a mente agora
+- ps: como são minhas anotações mesmo vou misturar português e inglês mesmo,kkkk
+
+
+
+aplicação:
+regra de negócio
+
+
+
+
+infraestrutura:
