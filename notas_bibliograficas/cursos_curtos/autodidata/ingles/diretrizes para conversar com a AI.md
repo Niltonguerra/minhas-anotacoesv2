@@ -1,7 +1,8 @@
 ---
 Date: 2026-08-03
 tags:
-  - ingles
+  - autodidata
+  - autodidata/ingles
 ---
 
 # Resumo da nota:
@@ -16,11 +17,6 @@ table of contents: Create table of contents
 
 
 # Explicação dos tópicos:
-
-
-
-
-
 
 ```
 Let's have a conversation in English.
