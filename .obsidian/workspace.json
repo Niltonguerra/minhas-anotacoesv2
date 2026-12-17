@@ -232,7 +232,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 483.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -253,7 +253,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f4c768063e9835e2",
+  "active": "44b7bb03fdae1d96",
   "lastOpenFiles": [
     "notas_bibliograficas/cursos_curtos/autodidata/ingles/diretrizes para conversar com a AI.md",
     "notas_bibliograficas/cursos_curtos/autodidata/ingles/anotações videos.md",
