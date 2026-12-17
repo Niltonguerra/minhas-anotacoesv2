@@ -14,7 +14,7 @@ comando para criar o sumário automaticamente:
 table of contents: Create table of contents
 
 
-# Explicação dos tópico s:
+# Explicação dos tópicos:
 
 
 
