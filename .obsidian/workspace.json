@@ -84,7 +84,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 258.5
+    "width": 258.5,
+    "collapsed": true
   },
   "right": {
     "id": "97b02b840f8d46bb",
@@ -253,7 +254,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "44b7bb03fdae1d96",
+  "active": "f4c768063e9835e2",
   "lastOpenFiles": [
     "notas_bibliograficas/cursos_curtos/autodidata/ingles/diretrizes para conversar com a AI.md",
     "notas_bibliograficas/cursos_curtos/autodidata/ingles/anotações videos.md",
