@@ -16,10 +16,6 @@ table of contents: Create table of contents
 
 
 # Explicação dos tópicos:
-
-
-
-
 comando para criar solução:
 ``` bash
 dotnet new solution
@@ -33,6 +29,32 @@ quando foi criado:
 - criado em 2003 no livro domain driver design do autor erick evans
 
 ## dicas:
+![[Pasted image 20261217212252.png]]
 - a entidade deve ser auto suficiente, as validação de campos e libs que fazem a mesma devem ser auto contidas dentro da classe entidade.
+
+
+apenas para fins educacionais
+classe base:
+![[Pasted image 20261217212629.png]]
+classe filha:
+![[Pasted image 20261217212701.png]]
+private set, porque ela só pode ser alterada por métodos disponibilizados dentro da classe, evita de o usuário fazer:
+user.Name = "João#gmail.com"
+
+
+
+- **Objetos** _escondem_ seus dados por trás de abstrações e _expõem funções_ que operam sobre esses dados.
+
+- **Estruturas de dados** _expõem_ seus dados diretamente e _não têm funções_ relevantes (apenas guardam valores).
+
+
+
+
+
+
+
+
+
+
 
 
