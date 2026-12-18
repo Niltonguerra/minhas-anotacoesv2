@@ -16,6 +16,9 @@ table of contents: Create table of contents
 
 # Explicação dos tópicos:
 
+![[Pasted image 20261217211334.png]]cada entidade deve se autovalidar
+
+
 
 
 
