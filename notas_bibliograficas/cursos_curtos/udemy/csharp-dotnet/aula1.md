@@ -47,10 +47,16 @@ user.Name = "João#gmail.com"
 
 - **Estruturas de dados** _expõem_ seus dados diretamente e _não têm funções_ relevantes (apenas guardam valores).
 
+![[Pasted image 20261218221752.png]]
+métodos de acesso:
+![[Pasted image 20261218221819.png]]![[Pasted image 20261218221916.png]]
 
 
 
 
+tem que inicializar o _errors se não ele dá erro porque ele nunca foi inicializado como variável no contexto
+![[Pasted image 20261218222101.png]]
+- referente a classe Base
 
 
 
