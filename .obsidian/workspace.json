@@ -16,7 +16,9 @@
                 "file": "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1.2-coisas do csharp.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "1.2-coisas do csharp"
