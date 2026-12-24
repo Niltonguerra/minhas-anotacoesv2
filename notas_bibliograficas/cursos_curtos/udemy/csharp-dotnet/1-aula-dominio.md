@@ -81,4 +81,11 @@ ex:
 para a entidade User(que está em user.cs) que herda da entidade base(que está em base.cs), você cria um UserValidator(que está no arquivo userValidator.cs) dentro de uma basta Validators.
 
 - o bastractValidator vem da lib FluentValidation:
+- exemplo de validator:
+![[Pasted image 20261224151936.png]]
 
+- o Matches é uma validação que permite validar regex:
+  ![[Pasted image 20261224152143.png]]
+
+aplicando a classe userValidator a entidade User:
+![[Pasted image 20261224152638.png]]
