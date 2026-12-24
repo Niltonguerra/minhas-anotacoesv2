@@ -15,7 +15,10 @@ table of contents: Create table of contents
 
 
 # Explicação dos tópicos:
-- esse novo curso teve um
+- esse novo curso teve um setup inicial( pulei boa parte dele.)
+
+- volumes são dados persistentes criados e gerenciados pelo  docker
+
 
 
 
