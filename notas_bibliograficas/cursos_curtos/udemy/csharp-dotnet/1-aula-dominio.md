@@ -72,11 +72,13 @@ métodos de acesso:![[Pasted image 20261218221916.png]]
 
 
 
-
-![[Pasted image 20261217212252.png]]
-
+- não esqueça de instanciar a propriedade Errors no classe que herda a classe Base![[Pasted image 20261217212252.png]]
 
 
 
+as validações de uma classe devem ser validadas em um arquivo a parte
+ex: 
+para a entidade User(que está em user.cs) que herda da entidade base(que está em base.cs), você cria um UserValidator(que está no arquivo userValidator.cs) dentro de uma basta Validators.
 
+- o bastractValidator vem da lib FluentValidation:
 
