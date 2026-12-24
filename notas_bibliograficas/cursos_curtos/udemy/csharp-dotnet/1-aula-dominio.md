@@ -87,5 +87,6 @@ para a entidade User(que está em user.cs) que herda da entidade base(que está 
 - o Matches é uma validação que permite validar regex:
   ![[Pasted image 20261224152143.png]]
 
-aplicando a classe userValidator a entidade User:
-![[Pasted image 20261224152638.png]]
+aplicando a classe userValidator a entidade User:![[Pasted image 20261224152638.png]]
+
+
