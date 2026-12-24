@@ -19,7 +19,8 @@ table of contents: Create table of contents
 pastas na camada de infraestrutura:
 ![[Pasted image 20261224155107.png]]
 
-
+- o professor estava falando muita coisa estranha e por conta disso acabei desistindo e iniciando um novo curso.
+- então provavelmente vou falar de novo de algumas coisas que já falei.
 
 
 
