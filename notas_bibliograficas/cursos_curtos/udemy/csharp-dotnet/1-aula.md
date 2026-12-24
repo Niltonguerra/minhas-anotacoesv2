@@ -34,9 +34,9 @@ quando foi criado:
 
 
 apenas para fins educacionais
-classe base:
+classe abstrata:
 ![[Pasted image 20261217212629.png]]
-classe filha:
+classe filha, classe que herda a classe abstrata:
 ![[Pasted image 20261217212701.png]]
 private set, porque ela só pode ser alterada por métodos disponibilizados dentro da classe, evita de o usuário fazer:
 user.Name = "João#gmail.com"
@@ -57,6 +57,9 @@ métodos de acesso:
 tem que inicializar o _errors se não ele dá erro porque ele nunca foi inicializado como variável no contexto
 ![[Pasted image 20261218222101.png]]
 - referente a classe Base
+
+
+
 
 
 

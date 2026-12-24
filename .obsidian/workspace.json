@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1.2-coisas do csharp.md",
+                "file": "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1-aula.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1.2-coisas do csharp"
+              "title": "1-aula"
             }
           }
         ]
@@ -235,7 +235,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 334.5
+    "width": 334.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -258,16 +259,17 @@
   },
   "active": "18b82bfaebaceddb",
   "lastOpenFiles": [
-    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1.1-para que serve o namespace.md",
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1.2-coisas do csharp.md",
-    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/aula1.md",
-    "Pasted image 20261218222101.png",
-    "Pasted image 20261218221916.png",
-    "Pasted image 20261218221819.png",
-    "Pasted image 20261218221752.png",
-    "Pasted image 20261217212701.png",
-    "Pasted image 20261217212629.png",
-    "Pasted image 20261217212252.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261218222101.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261217212701.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261217212629.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261217212252.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1.1-para que serve o namespace.md",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1-aula.md",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261218221916.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261218221819.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261218221752.png",
     "Pasted image 20261217211334.png",
     "Pasted image 20261217212238.png",
     "notas_bibliograficas/cursos_curtos/udemy/indice-udemy.md",
@@ -300,9 +302,7 @@
     "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula05/Objeto de valor e regras de negócio.md",
     "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula05/DDD -Aula5-posgraduacao.pdf",
     "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula04/DDD -Aula4-posgraduacao.pdf",
-    "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula03/DDD -Aula3-posgraduacao.pdf",
     "DDD - Aula 6 - PÓS-GRADUAÇÃO ON.pdf.md",
-    "Ddrdgdgf.md",
-    "Teste.md"
+    "Ddrdgdgf.md"
   ]
 }
