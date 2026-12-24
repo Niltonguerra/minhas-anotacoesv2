@@ -28,9 +28,8 @@ explicação de arquitetura de camadas:
 quando foi criado:
 - criado em 2003 no livro domain driver design do autor erick evans
 
-## dicas:
-![[Pasted image 20261217212252.png]]
-- a entidade deve ser auto suficiente, as validação de campos e libs que fazem a mesma devem ser auto contidas dentro da classe entidade.
+
+a entidade deve ser auto suficiente, as validação de campos e libs que fazem a mesma devem ser auto contidas dentro da classe entidade.
 
 
 apenas para fins educacionais
@@ -41,26 +40,40 @@ classe filha, classe que herda a classe abstrata:
 private set, porque ela só pode ser alterada por métodos disponibilizados dentro da classe, evita de o usuário fazer:
 user.Name = "João#gmail.com"
 
-
-
 - **Objetos** _escondem_ seus dados por trás de abstrações e _expõem funções_ que operam sobre esses dados.
 
 - **Estruturas de dados** _expõem_ seus dados diretamente e _não têm funções_ relevantes (apenas guardam valores).
 
-![[Pasted image 20261218221752.png]]
-métodos de acesso:
-![[Pasted image 20261218221819.png]]![[Pasted image 20261218221916.png]]
 
+## construindo uma entidade: 
+![[Pasted image 20261218221752.png]]
 
 
 
 tem que inicializar o _errors se não ele dá erro porque ele nunca foi inicializado como variável no contexto
 ![[Pasted image 20261218222101.png]]
-- referente a classe Base
+- referente a classe Base, lá em cima
+
+
+### práticas ruins
+entidade anemica:![[Pasted image 20261224145147.png]]
+- é uma entidade que só tem propriedades e não tem propriedades.
+
+
+
+### práticas boas:
+![[Pasted image 20261224145802.png]]
+
+- o protected é para ser usado pela própria classe
+
+
+métodos de acesso:![[Pasted image 20261218221916.png]]
+- Validate() é abstração da base
 
 
 
 
+![[Pasted image 20261217212252.png]]
 
 
 

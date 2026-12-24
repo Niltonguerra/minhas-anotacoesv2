@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1-aula.md",
+                "file": "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1-aula-dominio.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1-aula"
+              "title": "1-aula-dominio"
             }
           }
         ]
@@ -259,6 +259,8 @@
   },
   "active": "18b82bfaebaceddb",
   "lastOpenFiles": [
+    "Pasted image 20261224145802.png",
+    "Pasted image 20261224145147.png",
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1.2-coisas do csharp.md",
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261218222101.png",
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261217212701.png",
@@ -266,7 +268,7 @@
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261217212629.png",
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261217212252.png",
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1.1-para que serve o namespace.md",
-    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1-aula.md",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1-aula-dominio.md",
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261218221916.png",
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261218221819.png",
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261218221752.png",
@@ -294,7 +296,6 @@
     "notas_bibliograficas/cursos_longos/FIAP/modulo5/microservicos/9-microserviços-antipatterns.md",
     "notas_bibliograficas/cursos_longos/FIAP/modulo5/microservicos/7-microserviços-patterns.md",
     "notas_bibliograficas/cursos_longos/FIAP/modulo5/microservicos/6-patterns no microserviços-gateway e service discovery.md",
-    "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/img/Pasted image 20260907205234.png",
     "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/material de estudo/tentativas de fazer a prova/tentativa01/analista_de_ti.pdf",
     "Sem tínxndkwkktulo.md",
     "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula06/DDD -Aula6-posgraduacao.pdf",
