@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1-aula-dominio.md",
+                "file": "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/service/2-aula-infraestrutura.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "1-aula-dominio"
+              "title": "2-aula-infraestrutura"
             }
           }
         ]
@@ -86,8 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 258.5,
-    "collapsed": true
+    "width": 258.5
   },
   "right": {
     "id": "97b02b840f8d46bb",
@@ -259,21 +258,25 @@
   },
   "active": "18b82bfaebaceddb",
   "lastOpenFiles": [
-    "Pasted image 20261224152638.png",
-    "Pasted image 20261224152143.png",
-    "Pasted image 20261224151936.png",
-    "Pasted image 20261224145802.png",
-    "Pasted image 20261224145147.png",
-    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1.2-coisas do csharp.md",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261224155107.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/service/2-aula-infraestrutura.md",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/dominio/1-aula-dominio.md",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/Untitled",
+    "notas_bibliograficas/cursos_curtos/udemy/Untitled",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/dominio/1.1-para que serve o namespace.md",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/dominio/1.2-coisas do csharp.md",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/service",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/dominio",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261224154732.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261224154701.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261224152638.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261224152143.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261224151936.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261224145802.png",
+    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261224145147.png",
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261218222101.png",
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261217212701.png",
     "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img",
-    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261217212629.png",
-    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261217212252.png",
-    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1.1-para que serve o namespace.md",
-    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/1-aula-dominio.md",
-    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261218221916.png",
-    "notas_bibliograficas/cursos_curtos/udemy/csharp-dotnet/img/Pasted image 20261218221819.png",
     "notas_bibliograficas/cursos_curtos/udemy/indice-udemy.md",
     "notas_bibliograficas/cursos_curtos/autodidata/ingles/anotações videos.md",
     "notas_bibliograficas/cursos_curtos/autodidata/ingles/diretrizes para conversar com a AI.md",
@@ -298,12 +301,7 @@
     "notas_bibliograficas/cursos_longos/FIAP/modulo5/microservicos/6-patterns no microserviços-gateway e service discovery.md",
     "notas_bibliograficas/cursos_curtos/concursosPublicos/Concurso_Public_CRECI_SP-21-09-2026/material de estudo/tentativas de fazer a prova/tentativa01/analista_de_ti.pdf",
     "Sem tínxndkwkktulo.md",
-    "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula06/DDD -Aula6-posgraduacao.pdf",
-    "~syncthing~Sem tínxndkwkktulo.md.tmp",
     "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula05/Objeto de valor e regras de negócio.md",
-    "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula05/DDD -Aula5-posgraduacao.pdf",
-    "notas_bibliograficas/cursos_longos/FIAP/modulo1/DDD/aula04/DDD -Aula4-posgraduacao.pdf",
-    "DDD - Aula 6 - PÓS-GRADUAÇÃO ON.pdf.md",
-    "Ddrdgdgf.md"
+    "DDD - Aula 6 - PÓS-GRADUAÇÃO ON.pdf.md"
   ]
 }
